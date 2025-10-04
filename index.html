@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的个人网站</title>
+  <style>
+    body {
+      font-family: "Microsoft YaHei", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #f9f9f9, #e6f7ff);
+    }
+    header {
+      background: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+    header h1 {
+      margin: 0;
+    }
+    main {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    h2 {
+      color: #0077b6;
+      border-bottom: 2px solid #0077b6;
+      display: inline-block;
+      margin-bottom: 1rem;
+    }
+    .game-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+    .game-card {
+      background: white;
+      border-radius: 12px;
+      padding: 1.5rem;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .game-card:hover {
+      transform: scale(1.05);
+    }
+    .game-card a {
+      text-decoration: none;
+      color: #0077b6;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #0077b6;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>欢迎来到我的个人网站</h1>
+    <p>这里有我的简介和一些小游戏 🎮</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>关于我</h2>
+      <p>大家好，我是某某。这是我的个人网站，我喜欢编程、音乐和游戏！</p>
+    </section>
+
+    <section>
+      <h2>小游戏入口</h2>
+      <div class="game-links">
+        <div class="game-card">
+          <p>贪吃蛇</p>
+          <a href="games/snake.html" target="_blank">进入游戏</a>
+        </div>
+        <div class="game-card">
+          <p>俄罗斯方块</p>
+          <a href="games/tetris.html" target="_blank">进入游戏</a>
+        </div>
+        <div class="game-card">
+          <p>打地鼠</p>
+          <a href="games/whackamole.html" target="_blank">进入游戏</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 我的个人网站 | 设计 by Me</p>
+  </footer>
+</body>
+</html>
